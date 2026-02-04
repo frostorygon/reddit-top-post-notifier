@@ -1,0 +1,5 @@
+{
+  "subreddits": ["Python", "programming", "LocalLLaMA"],
+  "karma_threshold": 500,
+  "check_interval_seconds": 300
+}
